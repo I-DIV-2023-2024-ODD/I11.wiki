@@ -1,2 +1,2 @@
 # Team members
-1. Vaishnavi Arun Muttangi
+1. Vaishnavi Arun Muttangi 
