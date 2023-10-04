@@ -522,7 +522,7 @@ Sl No. | Functions
 
 </html>
 
-Problem definition version 1.3:-
+### Problem definition version 1.3:-
 _Design an automatic vegetable cutting machine, which should be portable, user friendly and contain a vessel to collect chopped vegetables. It should also be handled digitally and have an alarm to indicate the end of cutting process. The volume of machine should be 1.5*1.5*2 cubic feet and its weight should be around 3kg to 4kg. It should cost below 10000. The machine must be of yellow and green color and it should have 3 to 4 blades to cut. The machine must work on electricity. It should also be able to peel vegetables if required and take minimum time to chop the vegetables. It should be able to cut vegetables in different shapes and also have a provision to store chopped vegetable._
 
 
