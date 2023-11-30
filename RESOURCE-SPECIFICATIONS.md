@@ -14,4 +14,3 @@ Total mass= 3.179 kg
 Force
 F=m×µ
 F= 3.179×0.85
-F= 3.16115 N/m
