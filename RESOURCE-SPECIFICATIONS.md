@@ -22,18 +22,18 @@ F=2.6 N/m
 ### TORQUE
 
 T=F×r
-T=2.6×2.5
-T=6.5  kg/cm
+T=2.6×1.75
+T=4.55  kg/cm
 
 Safety factor =1.5
-Total Torque = 3.97375×1.5= 5.960625 kg/cm
+Total Torque = 4.55×1.5= 6.825 kg/cm
 
 By comparing the above Torque value to the RPM motor chart
 Motor should be of 10 RPM
 power calculations
 Sl No.	Components       Quantity    Current	Total Current
-1	Arduino mega2560  1	1     0.4A	0.4×1.2=0.48A
-2	DC motor	  2	5V    0.3A	0.3×1.2×2=0.72A
+1	DC motor          2     5v     0.3A     0.3x1.2x2=0.72A 
+2	Arduino mega2560  1	1     0.4A	0.4×1.2=0.48A
 
 TOTAL CURRENT = 0.48+0.72 =1.2A
 POWER= VxI =5V×1.2A =6 watts
