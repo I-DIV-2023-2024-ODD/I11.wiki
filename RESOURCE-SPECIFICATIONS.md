@@ -3,26 +3,27 @@ Force
 F=m×µ
 To calculate force the mass required is
 Mass of each individual components :
-M1=0.84 kg(Mass of wooden block)
-M2=0.486 kg(Mass of Base Plate)
-M3=1.281 kg(Mass of Belt drive)
-M4=0.095 kg(Mass of Blade)
-M5=0.361 kg(Mass of DC)
-M6=0.486 kg(Mass of Plate Side)
-M7=0.170 kg(mass of Shaft)
-Total mass= 3.179 kg
+M1=2.1 kg(Mass of foam sheet)
+M2=0.84 kg(Mass of wooden block)
+M3=0.486 kg(Mass of Base Plate)
+M4=1.281 kg(Mass of Belt drive)
+M5=0.095 kg(Mass of Blade)
+M6=0.361 kg(Mass of DC)
+M7=0.486 kg(Mass of Plate Side)
+M8=0.170 kg(mass of Shaft)
+Total mass= 5.279 kg
 
  ### FORCE
 
 F=m×µ
-F= 3.179×0.5
-F=1.5895
+F= 5.279×0.5
+F=2.6 N/m
 
 ### TORQUE
 
 T=F×r
-T=1.5895×2.5
-T=3.97375  kg/cm
+T=2.6×2.5
+T=6.5  kg/cm
 
 Safety factor =1.5
 Total Torque = 3.97375×1.5= 5.960625 kg/cm
