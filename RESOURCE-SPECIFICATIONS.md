@@ -28,12 +28,12 @@ Safety factor =1.5
 Total Torque = 3.97375×1.5= 5.960625 kg/cm
 
 By comparing the above Torque value to the RPM motor chart
-It is understood that the
 Motor should be of 10 RPM
 power calculations
-Sl No.	Components	Unit	Voltage	Current	Total Current
-1	Arduino mega2560	1	5V	0.4A	0.4×1.2=0.48A
-2	DC motor	2	5V	0.3A	0.3×1.2×2=0.72A
+Sl No.	Components       Quantity    Current	Total Current
+1	Arduino mega2560  1	1     0.4A	0.4×1.2=0.48A
+2	DC motor	  2	5V    0.3A	0.3×1.2×2=0.72A
+
 TOTAL CURRENT = 0.48+0.72 =1.2A
 POWER= VxI =5V×1.2A =6 watts
 The power is 6 watt so we can use 5V,2A × 2 adapters
