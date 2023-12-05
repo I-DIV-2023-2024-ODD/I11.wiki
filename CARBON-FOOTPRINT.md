@@ -1,0 +1,9 @@
+# CARBON FOOTPRINT
+Assume that the machine runs continuously for 3 hours per day.
+Carbon foot print is CO2 which is released into the atmosphere as a result of the activity.
+Carbon emission is considered as 0.85kg of CO2/year.
+Total power consumption for our project is 5W minimum consumption in a day=5W*3hrs=15Wh=0.015kwh
+yearly usage =0.015kwh*300days=4.5kwh assuming the cost is Rs.7
+yearly money spent=4.5kwh*Rs.7=Rs31.5
+Assuming the carbon emission factor is 0.85kg of CO2/year=4.5kwh*0.85kg=3.825kg of CO2
+therefore the carbon emission by vegetable cutting machine is=3.825kg of CO2
