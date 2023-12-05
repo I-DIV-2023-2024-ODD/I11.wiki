@@ -9,4 +9,4 @@ SL.NO  CONSUMABLES LENGTH(m) WIDTH(m) THICKNESS(m) VOLUME(m^3) WEIGHT(kg) QUANTI
        DRIVE
 3     SHAFT         -         0.15     0.005         1.1*10^-5     0.090        1         1.1*10^-5         0.090            20-25          -           4.5 
        ROD 
-4      DC           0.02      0.026      0.01         5.2*10^-5     0.15                   5.2*10^-5         0.15             
+4      DC           0.02      0.026      0.01         5.2*10^-5     0.15                   5.2*10^-5         0.15            3.75           _           4.2
