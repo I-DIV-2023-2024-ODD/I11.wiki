@@ -3,7 +3,7 @@ SL.NO  CONSUMABLES LENGTH(m) WIDTH(m) THICKNESS(m) VOLUME(m^3) WEIGHT(kg) QUANTI
                                                                                                                      ENERGY MJ/m^3  ENERGY MJ/KG   ENERGY  
                                                                                                                                                  
 
-1     FOAM     0.32      0.32     0.004       4.096*10^-4    0.47       7       4.096*10^-4         0.47         88.4-164.1       117           55
+1     ALLUMINIUM     0.32      0.32     0.004       4.096*10^-4    0.47       7       4.096*10^-4         0.47         88.4-164.1       117           55
        SHEET
 2      BELT          0.6       0.1      0.002        1.2*10^-4     0.078      1         1.2*10^-4          0.078              -           100          7.8
        DRIVE
