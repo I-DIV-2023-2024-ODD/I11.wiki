@@ -17,11 +17,11 @@ F=1.016
 ### TORQUE
 
 T=F×r
-T=1.016*
-T=  kg/cm
+T=1.016*4
+T= 4.064 kg/cm
 
 Safety factor =1.5
-Total Torque = 4.55×1.5= 6.825 kg/cm
+Total Torque = 4.064×1.5= 6.096 kg/cm
 
 By comparing the above Torque value to the RPM motor chart
 Motor should be of 10 RPM
