@@ -7,19 +7,18 @@ M1=1.281 kg(Mass of Belt drive)
 M2=0.095 kg(Mass of Blade)
 M3=0.486 kg(Mass of Plate Side)
 M4=0.170 kg(mass of Shaft)
-Total mass= 5.279 kg
-
+Total mass= 2.032 kg
  ### FORCE
 
 F=m×µ
-F= 4.007×0.5
-F=2.0kg
+F= 2.032*0.5
+F=1.016
 
 ### TORQUE
 
 T=F×r
-T=2.0×
-T=4.55  kg/cm
+T=1.016*
+T=  kg/cm
 
 Safety factor =1.5
 Total Torque = 4.55×1.5= 6.825 kg/cm
