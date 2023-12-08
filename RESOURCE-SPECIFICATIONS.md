@@ -16,13 +16,13 @@ Total mass= 5.279 kg
  ### FORCE
 
 F=m×µ
-F= 5.279×0.5
-F=2.6 N/m
+F= 4.007×0.5
+F=2.0kg
 
 ### TORQUE
 
 T=F×r
-T=2.6×1.75
+T=2.0×
 T=4.55  kg/cm
 
 Safety factor =1.5
